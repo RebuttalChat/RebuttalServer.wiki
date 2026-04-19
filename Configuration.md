@@ -27,7 +27,10 @@ A locally hosted image to use as the server logo. Must be relative to the server
 
 ### gravatarfallback
 
-Which [Default Image](https://en.gravatar.com/site/implement/images/) to use when the user has not set a gravatar.
+Which Default Image to use when the user has not set a gravatar.
+One of `mp`, `identicon`, `monsterid`, `wavatar`, `retro`, `robohash`, `blank`
+
+Options may be added or removed by Gravatar.
 
 ### plugins
 
