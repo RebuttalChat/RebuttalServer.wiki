@@ -7,11 +7,9 @@ Before first run be sure to copy `config-example.json` to `config.json` and chan
 You can choose which storage backend is used by this instance. Each backend has distinct advantages and disadvantages and comparing these is beyond the scope of this page.
 
 Currently working backends:
-- JSON
-- SQLite
-
-Currently in work:
-- MySQL
+- `json`
+- `sqlite`
+- `mysql`
 
 ### port
 
@@ -36,6 +34,23 @@ Options may be added or removed by Gravatar.
 
 A list of strings. Each of these are extra plugins loaded from `/plugin` to add extra features to the server
 
-### url
+## Environment
 
-The external hostname & optionally port to access content from. This needs to match how users are connecting in, as it's used to create Fully-qualified URLs
+Some options can be set by environment variable.
+
+### `mysql` Storage specific options
+
+#### `REBUTTAL_MYSQL_USERNAME`
+The username to use to connect to the MySQL server
+
+#### `REBUTTAL_MYSQL_PASSWORD`
+The password to use to connect to the MySQL server
+
+#### `REBUTTAL_MYSQL_DATABASE`
+The database to use in the MySQL server
+
+#### `REBUTTAL_MYSQL_HOST`
+The host on which the MySQL Server is running
+
+#### `TEST_MYSQL`
+Specifically used by the `yarn test` to ensure MySQL tests are run too. Considered true if set to any value
