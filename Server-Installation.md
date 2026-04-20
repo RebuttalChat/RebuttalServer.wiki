@@ -33,7 +33,7 @@ nano config.json
 | Server Option      |  Effect                                                                 |
 | ------------------ | ----------------------------------------------------------------------- |
 | `serverimg`        | relative path to an image in ./public/                                  |
-| `servername`       | Text under image on login page. Accepts Markdown                        |
+| `servername`       | Text under image on login page.                                         |
 | `port`             | Port to bind for this server. default is 9000                           |
 | `storage`          | See [Storage](#storage). Default `json`                                 |
 | `gravatarfallback` | See [Gravatar](https://en.gravatar.com/site/implement/images/) Default `monsterid` |
