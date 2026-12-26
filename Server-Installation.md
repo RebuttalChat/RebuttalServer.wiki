@@ -87,6 +87,13 @@ TBC
 
 TBC
 
+
+The Websocket timeout needs to be high to account for mobile device power saving. Setting it too low causes clients to be kicked offline regularly
+```
+proxy_read_timeout 3600s;
+proxy_send_timeout 3600s;
+```
+
 ## Using
 
 ### Permissions & Groups
